@@ -1,0 +1,2 @@
+# garandpalacehotel
+new website
